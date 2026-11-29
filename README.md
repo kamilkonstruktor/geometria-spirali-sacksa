@@ -1,5 +1,7 @@
 # Geometria łuków na spirali Sacksa
 
+[English version](README.en.md)
+
 *To zapis moich hobbystycznych eksperymentów — kod i opis wyników przygotowałem z pomocą AI, a notatka nie była recenzowana naukowo.*
 
 Na wykresie liczb pierwszych zaznaczyłem odręcznie kilka gęstych, zakrzywionych pasm. Gdy pogrupowałem punkty według kierunków łuków, wszystkie **341 punktów** jednej grupy znalazło się między 120° a 240°. Sprawdziłem, skąd biorą się te granice i czy w takim obszarze łatwiej trafić na liczbę pierwszą.
